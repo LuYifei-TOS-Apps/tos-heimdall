@@ -1,0 +1,33 @@
+{
+  "id": "heimdall",
+  "recipe": "heimdall-v1",
+  "version": "2.8.4.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-heimdall#readme",
+  "official": "https://github.com/linuxserver/Heimdall",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Heimdall",
+      "auth": "LinuxServer.io",
+      "descript": "Organize links to your NAS applications and frequently used websites on one dashboard.",
+      "important": "Open port 18881 on a trusted network. Set a password for the dashboard user before allowing other users to reach the service.",
+      "release_note": "Initial TOS package for Heimdall 2.8.4."
+    },
+    "zh-cn": {
+      "name": "Heimdall",
+      "auth": "LinuxServer.io",
+      "descript": "在同一仪表板上整理 NAS 应用和常用网站的快捷入口。",
+      "important": "请在可信网络内使用 18881 端口，并在允许其他用户访问前为仪表板账号设置密码。",
+      "release_note": "首次发布 Heimdall 2.8.4 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Heimdall",
+      "auth": "LinuxServer.io",
+      "descript": "在同一儀表板上整理 NAS 應用程式和常用網站的捷徑。",
+      "important": "請在可信網絡內使用 18881 連接埠，並在允許其他使用者存取前設定儀表板帳戶的密碼。",
+      "release_note": "首次發佈 Heimdall 2.8.4 的 TOS 安裝套件。"
+    }
+  }
+}
