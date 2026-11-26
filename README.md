@@ -19,3 +19,5 @@ Heimdall 用于集中管理 NAS 应用和常用网站的快捷入口。
 TOS 应用数据目录存放 Heimdall 的设置、快捷入口和已上传图标。卸载或迁移前请备份。
 
 [上游项目 / Upstream](https://github.com/linuxserver/Heimdall) · [容器说明 / Container documentation](https://github.com/linuxserver/docker-heimdall)
+
+[隐私政策 / Privacy policy](PRIVACY.md)
